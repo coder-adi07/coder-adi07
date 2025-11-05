@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/212872857?s=400&u=acacb75cc190bdb26abd024c217d3fbfba4455ac&v=4" />
-</p>
+
 
 <h1 align="center">👋 Hi there, I'm Aditya (coder-adi07)!</h1>
 >

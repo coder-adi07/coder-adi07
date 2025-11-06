@@ -10,7 +10,7 @@
 ---
 
 ### 🧠 About Me  
-I'm a passionate web developer currently learning **HTML, CSS, JavaScript, React**, and **Tailwind CSS**.  
+I'm a passionate web developer currently learning **HTML, CSS, JavaScript, NodeJs, React**, and **Tailwind CSS**.  
 My goal is to become a skilled **Full-Stack Developer** 💪  
 
 ✨ I believe — “Code isn’t just a skill, it’s an art.”  

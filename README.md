@@ -1,6 +1,6 @@
 
 
-<h1 align="center">👋 Hi there, I'm Aditya (coder-adi07)!</h1>
+<h1 align="center">👋 Hi there, I'm Adittya (coder-adi07)!</h1>
 >
 
 <p align="center">

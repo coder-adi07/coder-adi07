@@ -10,7 +10,7 @@
 ---
 
 ### 🧠 About Me  
-I'm a passionate web developer currently learning **HTML, CSS, JavaScript, NodeJs, React**, and **Tailwind CSS**.  
+I'm a passionate web developer currently learning **HTML, CSS, JavaScript, NodeJs, ExpressJs, React, MongoDb**, and **Tailwind CSS**.  
 My goal is to become a skilled **Full-Stack Developer** 💪  
 
 ✨ I believe — “Code isn’t just a skill, it’s an art.”  
@@ -25,6 +25,7 @@ My goal is to become a skilled **Full-Stack Developer** 💪
 ✅ Tailwind CSS  
 ✅ Git & GitHub  
 ✅ MongoDB
+✅ ExpressJs
 
 ---
 
@@ -44,7 +45,7 @@ My goal is to become a skilled **Full-Stack Developer** 💪
 
 ### 📫 Connect with Me  
 📧 Email: [adittyainfobd@gmail.com]  
-🌐 Portfolio: *Coming soon...*  
+🌐 Portfolio: [(https://adittya-portfolio-three.vercel.app) ]
 💬 Feel free to reach out or collaborate on projects!  
 
 ---

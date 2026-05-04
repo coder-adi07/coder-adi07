@@ -52,7 +52,7 @@ I am a professional **Full-Stack Web Developer** specializing in the **MERN Stac
 ### 📊 Performance Metrics & Activity
 
 <p align="center">
-  <!-- Main Stats Card with a Glassmorphism look -->
+  <!-- Main Stats Card -->
   <img src="https://github-readme-stats.vercel.app/api?username=coder-adi07&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" alt="Adittya's Stats" width="48%" />
   
   <!-- Current Streak Card -->
@@ -60,12 +60,12 @@ I am a professional **Full-Stack Web Developer** specializing in the **MERN Stac
 </p>
 
 <p align="center">
-  <!-- Most Used Languages with a cleaner layout -->
+  <!-- Most Used Languages -->
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=coder-adi07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Top Languages" width="60%" />
 </p>
 
 <p align="center">
-  <!-- GitHub Activity Graph - Highly Eye-catchy -->
+  <!-- GitHub Activity Graph -->
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=coder-adi07&theme=tokyonight&bg_color=0D1117&hide_border=true&color=58A6FF" alt="Adittya's Activity Graph" width="100%" />
 </p>
 ---

@@ -49,11 +49,20 @@ I am a professional **Full-Stack Web Developer** specializing in the **MERN Stac
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Stats & Performance
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=coder-adi07&show_icons=true&theme=tokyonight" alt="Adittya's Stats" />
+  <!-- GitHub Stats Card -->
+  <img src="https://github-readme-stats.vercel.app/api?username=coder-adi07&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Adittya's Stats" width="48%" />
+  
+  <!-- GitHub Streak Stats -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=coder-adi07&theme=tokyonight&hide_border=true" alt="Adittya's Streak" width="48%" />
 </p>
 
+<p align="center">
+  <!-- Top Languages Card -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=coder-adi07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="60%" />
+</p>
 ---
 
 ### 📫 Connect with Me

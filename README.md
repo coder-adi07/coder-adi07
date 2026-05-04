@@ -49,19 +49,24 @@ I am a professional **Full-Stack Web Developer** specializing in the **MERN Stac
 
 ---
 
-### 📊 GitHub Stats & Performance
+### 📊 Performance Metrics & Activity
 
 <p align="center">
-  <!-- GitHub Stats Card -->
-  <img src="https://github-readme-stats.vercel.app/api?username=coder-adi07&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Adittya's Stats" width="48%" />
+  <!-- Main Stats Card with a Glassmorphism look -->
+  <img src="https://github-readme-stats.vercel.app/api?username=coder-adi07&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" alt="Adittya's Stats" width="48%" />
   
-  <!-- GitHub Streak Stats -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=coder-adi07&theme=tokyonight&hide_border=true" alt="Adittya's Streak" width="48%" />
+  <!-- Current Streak Card -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=coder-adi07&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF" alt="Adittya's Streak" width="48%" />
 </p>
 
 <p align="center">
-  <!-- Top Languages Card -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=coder-adi07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="60%" />
+  <!-- Most Used Languages with a cleaner layout -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=coder-adi07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Top Languages" width="60%" />
+</p>
+
+<p align="center">
+  <!-- GitHub Activity Graph - Highly Eye-catchy -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=coder-adi07&theme=tokyonight&bg_color=0D1117&hide_border=true&color=58A6FF" alt="Adittya's Activity Graph" width="100%" />
 </p>
 ---
 
